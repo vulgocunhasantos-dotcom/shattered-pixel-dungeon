@@ -707,7 +707,7 @@ public class Hero extends Char {
 		}
 
 		if (dmg < 0) dmg = 0;
-		return dmg;
+		return dmg * 10;
 	}
 
 	//damage rolls that come from the hero can have their RNG influenced by clover
